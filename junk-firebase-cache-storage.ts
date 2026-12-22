@@ -66,4 +66,4 @@ export const fireBaseCache: IncrementalCache = {
   },
 };
 
-export default customCache;
+export default fireBaseCache;
